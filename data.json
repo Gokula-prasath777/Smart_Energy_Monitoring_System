@@ -1,0 +1,902 @@
+[
+    {
+        "voltage": 227.78,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:30:29.302880+00:00"
+    },
+    {
+        "voltage": 227.8,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:30:32.171996+00:00"
+    },
+    {
+        "voltage": 227.86,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:30:35.037386+00:00"
+    },
+    {
+        "voltage": 227.75,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:30:37.904937+00:00"
+    },
+    {
+        "voltage": 227.73,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:30:40.771540+00:00"
+    },
+    {
+        "voltage": 227.74,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:30:46.506160+00:00"
+    },
+    {
+        "voltage": 227.77,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:30:49.373249+00:00"
+    },
+    {
+        "voltage": 227.58,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:30:52.343544+00:00"
+    },
+    {
+        "voltage": 227.81,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:30:55.313512+00:00"
+    },
+    {
+        "voltage": 227.75,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:30:58.102020+00:00"
+    },
+    {
+        "voltage": 227.51,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:31:01.558759+00:00"
+    },
+    {
+        "voltage": 227.87,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:31:04.431171+00:00"
+    },
+    {
+        "voltage": 227.68,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:31:07.293380+00:00"
+    },
+    {
+        "voltage": 227.94,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:31:10.058154+00:00"
+    },
+    {
+        "voltage": 227.79,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:31:12.925906+00:00"
+    },
+    {
+        "voltage": 227.86,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:31:15.749004+00:00"
+    },
+    {
+        "voltage": 227.83,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:31:18.659880+00:00"
+    },
+    {
+        "voltage": 227.9,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:31:21.532659+00:00"
+    },
+    {
+        "voltage": 227.87,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:31:24.394202+00:00"
+    },
+    {
+        "voltage": 227.86,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:31:27.023581+00:00"
+    },
+    {
+        "voltage": 227.96,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:31:29.923747+00:00"
+    },
+    {
+        "voltage": 227.89,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:31:49.379859+00:00"
+    },
+    {
+        "voltage": 227.92,
+        "current": 0.13,
+        "power": 28.88,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-22T06:31:52.248502+00:00"
+    },
+    {
+        "voltage": 228.03,
+        "current": 0.13,
+        "power": 28.99,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-22T06:31:55.114536+00:00"
+    },
+    {
+        "voltage": 227.84,
+        "current": 0.13,
+        "power": 28.78,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-22T06:31:57.982013+00:00"
+    },
+    {
+        "voltage": 227.86,
+        "current": 0.12,
+        "power": 26.21,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-22T06:32:00.849558+00:00"
+    },
+    {
+        "voltage": 228.11,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:32:03.622769+00:00"
+    },
+    {
+        "voltage": 227.63,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0003,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:32:06.359964+00:00"
+    },
+    {
+        "voltage": 227.85,
+        "current": 0.11,
+        "power": 25.17,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-22T06:32:09.245937+00:00"
+    },
+    {
+        "voltage": 227.65,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:32:12.116617+00:00"
+    },
+    {
+        "voltage": 227.95,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:32:14.980212+00:00"
+    },
+    {
+        "voltage": 227.86,
+        "current": 0.13,
+        "power": 29.68,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-22T06:32:17.761315+00:00"
+    },
+    {
+        "voltage": 227.92,
+        "current": 0.1,
+        "power": 23.55,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-22T06:32:20.477607+00:00"
+    },
+    {
+        "voltage": 227.88,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:32:23.376998+00:00"
+    },
+    {
+        "voltage": 227.99,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:32:26.244748+00:00"
+    },
+    {
+        "voltage": 227.6,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:32:29.111529+00:00"
+    },
+    {
+        "voltage": 227.89,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:32:31.978776+00:00"
+    },
+    {
+        "voltage": 228.02,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:32:34.849485+00:00"
+    },
+    {
+        "voltage": 227.92,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:32:37.713335+00:00"
+    },
+    {
+        "voltage": 228.02,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:32:40.580853+00:00"
+    },
+    {
+        "voltage": 227.85,
+        "current": 0.15,
+        "power": 34.09,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-22T06:32:43.351811+00:00"
+    },
+    {
+        "voltage": 227.97,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:32:46.110043+00:00"
+    },
+    {
+        "voltage": 227.82,
+        "current": 0.11,
+        "power": 24.56,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-22T06:32:48.977599+00:00"
+    },
+    {
+        "voltage": 227.84,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:32:51.844204+00:00"
+    },
+    {
+        "voltage": 227.83,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:32:54.814077+00:00"
+    },
+    {
+        "voltage": 228.05,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:32:57.783489+00:00"
+    },
+    {
+        "voltage": 227.93,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:33:00.651133+00:00"
+    },
+    {
+        "voltage": 228.03,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:33:03.518253+00:00"
+    },
+    {
+        "voltage": 227.89,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:33:06.385326+00:00"
+    },
+    {
+        "voltage": 228.08,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:33:09.457070+00:00"
+    },
+    {
+        "voltage": 227.0,
+        "current": 0.11,
+        "power": 25.59,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-22T06:33:12.324056+00:00"
+    },
+    {
+        "voltage": 227.89,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:33:15.194818+00:00"
+    },
+    {
+        "voltage": 227.94,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:33:18.061964+00:00"
+    },
+    {
+        "voltage": 228.1,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:33:20.925941+00:00"
+    },
+    {
+        "voltage": 227.92,
+        "current": 0.1,
+        "power": 23.61,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-22T06:33:23.574931+00:00"
+    },
+    {
+        "voltage": 228.03,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0004,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:33:26.119745+00:00"
+    },
+    {
+        "voltage": 228.01,
+        "current": 0.1,
+        "power": 22.86,
+        "energy": 0.0005,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-22T06:33:29.117969+00:00"
+    },
+    {
+        "voltage": 227.8,
+        "current": 0.11,
+        "power": 25.96,
+        "energy": 0.0005,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-22T06:33:31.950633+00:00"
+    },
+    {
+        "voltage": 226.76,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0005,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:33:34.852714+00:00"
+    },
+    {
+        "voltage": 227.8,
+        "current": 0.14,
+        "power": 31.67,
+        "energy": 0.0005,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-22T06:33:37.722783+00:00"
+    },
+    {
+        "voltage": 228.0,
+        "current": 0.14,
+        "power": 31.46,
+        "energy": 0.0005,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-22T06:33:40.587263+00:00"
+    },
+    {
+        "voltage": 227.9,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0005,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:33:43.457323+00:00"
+    },
+    {
+        "voltage": 227.91,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0005,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:33:46.321329+00:00"
+    },
+    {
+        "voltage": 227.91,
+        "current": 0.1,
+        "power": 23.59,
+        "energy": 0.0005,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-22T06:33:49.188672+00:00"
+    },
+    {
+        "voltage": 227.85,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0005,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:33:52.060093+00:00"
+    },
+    {
+        "voltage": 227.9,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0005,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:33:54.923026+00:00"
+    },
+    {
+        "voltage": 227.96,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0005,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:33:57.790213+00:00"
+    },
+    {
+        "voltage": 227.98,
+        "current": 0.11,
+        "power": 24.93,
+        "energy": 0.0005,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-22T06:34:00.657567+00:00"
+    },
+    {
+        "voltage": 227.92,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0005,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:34:03.429274+00:00"
+    },
+    {
+        "voltage": 227.89,
+        "current": 0.14,
+        "power": 31.13,
+        "energy": 0.0006,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-22T06:34:06.189274+00:00"
+    },
+    {
+        "voltage": 227.88,
+        "current": 0.15,
+        "power": 34.83,
+        "energy": 0.0006,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-22T06:34:08.815618+00:00"
+    },
+    {
+        "voltage": 228.16,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0006,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:34:11.718947+00:00"
+    },
+    {
+        "voltage": 227.98,
+        "current": 0.12,
+        "power": 27.02,
+        "energy": 0.0006,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-22T06:34:14.586369+00:00"
+    },
+    {
+        "voltage": 227.96,
+        "current": 0.15,
+        "power": 34.69,
+        "energy": 0.0006,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-22T06:34:17.452013+00:00"
+    },
+    {
+        "voltage": 228.13,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0006,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:34:20.320911+00:00"
+    },
+    {
+        "voltage": 227.98,
+        "current": 0.1,
+        "power": 22.97,
+        "energy": 0.0006,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-22T06:34:23.288695+00:00"
+    },
+    {
+        "voltage": 227.84,
+        "current": 0.11,
+        "power": 24.58,
+        "energy": 0.0006,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-22T06:34:26.258802+00:00"
+    },
+    {
+        "voltage": 228.09,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0006,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:34:29.127469+00:00"
+    },
+    {
+        "voltage": 228.04,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0006,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:34:31.995565+00:00"
+    },
+    {
+        "voltage": 228.01,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0006,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-22T06:34:34.858815+00:00"
+    },
+    {
+        "voltage": 227.87,
+        "current": 0.13,
+        "power": 29.0,
+        "energy": 0.0006,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-22T06:34:37.726506+00:00"
+    },
+    {
+        "voltage": 227.52,
+        "current": 0.17,
+        "power": 38.79,
+        "energy": 0.0,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-24T09:53:59.714209+00:00"
+    },
+    {
+        "voltage": 227.71,
+        "current": 0.18,
+        "power": 40.85,
+        "energy": 0.0,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-24T09:54:02.580392+00:00"
+    },
+    {
+        "voltage": 227.69,
+        "current": 0.18,
+        "power": 41.04,
+        "energy": 0.0001,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-24T09:54:05.448665+00:00"
+    },
+    {
+        "voltage": 227.71,
+        "current": 0.17,
+        "power": 39.26,
+        "energy": 0.0001,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-24T09:54:08.313385+00:00"
+    },
+    {
+        "voltage": 227.64,
+        "current": 0.17,
+        "power": 39.61,
+        "energy": 0.0001,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-24T09:54:11.183145+00:00"
+    },
+    {
+        "voltage": 227.64,
+        "current": 0.17,
+        "power": 39.1,
+        "energy": 0.0001,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-24T09:54:13.819893+00:00"
+    },
+    {
+        "voltage": 227.67,
+        "current": 0.19,
+        "power": 42.7,
+        "energy": 0.0002,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-24T09:54:16.712165+00:00"
+    },
+    {
+        "voltage": 227.41,
+        "current": 0.19,
+        "power": 43.99,
+        "energy": 0.0002,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-24T09:54:19.781524+00:00"
+    },
+    {
+        "voltage": 227.67,
+        "current": 0.19,
+        "power": 42.63,
+        "energy": 0.0002,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-24T09:54:22.856641+00:00"
+    },
+    {
+        "voltage": 227.68,
+        "current": 0.17,
+        "power": 39.4,
+        "energy": 0.0002,
+        "cost": 0.0,
+        "suggestion": "High usage - Consider turning off unnecessary devices",
+        "timestamp": "2026-04-24T09:54:26.142397+00:00"
+    },
+    {
+        "voltage": 227.34,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0002,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-24T10:05:01.324013+00:00"
+    },
+    {
+        "voltage": 227.6,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0002,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-24T10:05:04.290100+00:00"
+    },
+    {
+        "voltage": 227.73,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0002,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-24T10:05:07.362214+00:00"
+    },
+    {
+        "voltage": 227.67,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0002,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-24T10:05:10.638465+00:00"
+    },
+    {
+        "voltage": 227.69,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0002,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-24T10:05:13.505118+00:00"
+    },
+    {
+        "voltage": 227.69,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0002,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-24T10:05:16.376877+00:00"
+    },
+    {
+        "voltage": 227.67,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0002,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-24T10:05:19.138436+00:00"
+    },
+    {
+        "voltage": 227.78,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0002,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-24T10:05:22.312941+00:00"
+    },
+    {
+        "voltage": 227.49,
+        "current": 0.0,
+        "power": 0.0,
+        "energy": 0.0002,
+        "cost": 0.0,
+        "suggestion": "Very low usage - System idle or minimal load",
+        "timestamp": "2026-04-24T10:05:25.179106+00:00"
+    }
+]
